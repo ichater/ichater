@@ -6,8 +6,9 @@ Senior Software Engineer with 6+ years of successful software delivery experienc
 has blended continuous deliberate learning, technical leadership, teaching, and hands-on software development.
 
 ### 🚀 My favourite sayings ### 
-"Controlling complexity is the essence of computer programming."
-"Everything should be made as simple as possible, but not simpler."
+- "Everything should be made as simple as possible, but not simpler." - attibuted to Albert Einstein
+- "Controlling complexity is the essence of computer programming." - Brian Kernighan
+- "Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live." — Martin Golding
 
 ### 💻 Programming Languages ### 
 JavaScript, TypeScript, C#
