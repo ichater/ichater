@@ -1,27 +1,18 @@
-## 👨‍💼 Developer Profile
+### 👨‍💻 About Me: 
+Senior Software Engineer with 6+ years of successful software delivery experience. Expert in JavaScript, TypeScript, React and Node.js. Specialized in Microservices Architecture, Micro Frontends and e2e testing Systems, leveraging AWS and Docker for cloud solutions. Led a team of 6+ developers at Ocean software delivering projects worth over 15 million in revenue.
 
+🛠️ My career path has blended continuous deliberate learning, technical leadership, teaching, and hands-on software development.
 
-#### 👨‍💻 About me: 
-I am a frontend developer specializing in the modern JavaScript stack with experience in web technologies including Vanilla JavaScript, React, NodeJs and TypeScript. I pride myself on having a growth mindset and, as such, I’m always looking to improve my skills. I am looking for an Agile software organization where I can use my skills to contribute while also growing as a developer.
-<br>
+🚀 My favourite sayings: 
+"Controlling complexity is the essence of computer programming."
+"Everything should be made as simple as possible, but not simpler."
 
-#### 🛠️ The journey so far:
-In 2019, motivated by genuine interest and needing a change, I embarked on my journey to learn to code with the sole goal of becoming a software developer and building a career in the tech industry. In 2021 I started my first professional job as a developer at REA and the rest is history.
-<br>
+💻 Programming Languages: JavaScript, TypeScript, C#
 
-#### 🚀 Favorite Sayings:
-- "Code is poetry written by programmers."
-- "Coding is thinking, not typing."
-- "The best error message is the one that never shows up."
+🔧 Technologies & Tools: React, React Native, Redux, Node.js, Express.js, GraphQL, Cypress, PostgreSQL, Jenkins, Babel, OAuth2, JWT, RESTful APIs, TDD, Webpack, Redis, MongoDB, Nginx, MySQL, SQL, DevOps, JIRA, AI Coding Tools (ChatGPT, GitHub Co-Pilot)
 
-<br>
+☁️ Cloud: CI/CD, Git, Gitlab, AWS Lambda, AWS S3, AWS DynamoDB, AWS EC2, AWS RDS, Azure DevOps, Azure Platform, AWS Lambda, API Gateway, S3, Prometheus, Terraform, Datadog, CDNs, CloudFront, Docker, Kubernetes, Splunk
 
-💻 **Programming Languages:** JavaScript, TypeScript
-<br>
-🔧 **Technologies & Tools:** HTML, CSS, React, Node.js, Git, RESTFUL APIs, Styled Components, Material UI, Jest, React Testing Library.
-<br>
-☁️ **Cloud:** CI/CD, Git, Gitlabm, CDNs, Docker
-<br>
-📊 **Methodologies:** SCRUM, Agile, TDD, BDD, clean code/DRY principals
-<br>
-🌐 **Interests:** RESTful APIs, Design Patterns, clean code/DRY principals
+📊 Methodologies: SCRUM, Agile, TDD, BDD
+
+🌐 Interests: Microservice Architecture, Event-Driven Systems, Data-Rich Applications, Software Architecture, Distributed Systems, Cloud Computing, Containerization
